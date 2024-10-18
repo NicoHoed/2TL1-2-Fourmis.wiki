@@ -24,15 +24,11 @@ Dr Entomologia souhaiterait disposer d’un programme pour analyser et mieux com
 
 ### 5. Interface utilisateur
 
-- Il sera représenté comme une carte visuelle simple montrant le nid, les pistes de phéromones et les sources de nourriture.
-- Le déplacement des fourmis sera vu en temps réel.
-- Une série de statistiques sera également disponible montrant le nombre de fourmis, la quantité de nourriture, etc. Disponibles en fin de simulation.
+Il sera représenté comme une carte visuelle simple montrant le nid, les pistes de phéromones et les sources de nourriture. Le déplacement des fourmis sera vu en temps réel. Une série de statistiques sera également disponible montrant le nombre de fourmis, la quantité de nourriture, etc. Disponibles en fin de simulation.
 
 ### 6. Exigences non-fonctionnelles
 
-- Au niveau de la performance, plusieurs centaines de fourmis devront être gérées sans ralentissement.
-- Le code devra être structuré afin de permettre des améliorations futures.
-- Les cas limites, comme l’absence de nourriture ou la surpopulation, devront également être gérés.
+Au niveau de la performance, plusieurs centaines de fourmis devront être gérées sans ralentissement. Le code devra être structuré afin de permettre des améliorations futures. Les cas limites, comme l’absence de nourriture ou la surpopulation, devront également être gérés.
 
 ### 7. Contraintes techniques
 
