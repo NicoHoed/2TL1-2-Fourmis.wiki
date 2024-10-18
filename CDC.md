@@ -36,16 +36,12 @@ Dr Entomologia souhaiterait disposer d’un programme pour analyser et mieux com
 
 ### 7. Contraintes techniques
 
-- Le code devra être écrit en Python 3.x avec une interface graphique.
-- Aucune animation avancée ne sera nécessaire et le programme pourra fonctionner sur Windows ou Linux sans devoir dépendre d’internet.
+Le code devra être écrit en Python 3.x avec une interface graphique. Aucune animation avancée ne sera nécessaire et le programme pourra fonctionner sur Windows ou Linux sans devoir dépendre d’internet.
 
 ### 8. Budget et échéances
 
-- Le budget sera limité car nous utilisons des solutions open-source.
-- La durée estimée sera de 3 à 4 mois avec validation intermédiaire des étapes clés.
+Le budget sera limité car nous utilisons des solutions open-source. La durée estimée sera de 3 à 4 mois avec validation intermédiaire des étapes clés.
 
 ### 9. Critères de succès
 
-- Toutes les fonctionnalités doivent fonctionner correctement.
-- Le programme doit être stable et doit gérer les cas particuliers.
-- L’interface doit être claire et intuitive pour l’observation.
+Toutes les fonctionnalités doivent fonctionner correctement. Le programme doit être stable et doit gérer les cas particuliers. L’interface doit être claire et intuitive pour l’observation.
