@@ -41,3 +41,7 @@ Le budget sera limité car nous utilisons des solutions open-source. La durée e
 ### 9. Critères de succès
 
 Toutes les fonctionnalités doivent fonctionner correctement. Le programme doit être stable et doit gérer les cas particuliers. L’interface doit être claire et intuitive pour l’observation.
+
+### 10. Chatbot
+
+https://chatgpt.com/share/671278d6-1c10-8011-9ced-d7d4023d883f
