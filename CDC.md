@@ -11,7 +11,7 @@ Dr Entomologia souhaiterait disposer d’un programme pour analyser et mieux com
 ### 3. Intervenants
 
 - **Client** : Dr Entomologia
-- **Prestataires** : Nicolas Hoedenaken, Pierre-Alexandre Hausman, et Edward Gay (développeurs au sein du cours de développement informatique 2)
+- **Prestataires** : Nicolas Hoedenaeken, Pierre-Alexandre Hausman, et Edward Gay (développeurs au sein du cours de développement informatique 2)
 
 ### 4. Exigences fonctionnelles
 
