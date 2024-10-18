@@ -1,1 +1,1 @@
-Welcome to the 2TL1-2-Fourmis wiki!
+Welcome to the ColonieConnect wiki!
