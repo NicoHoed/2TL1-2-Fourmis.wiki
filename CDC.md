@@ -1,6 +1,4 @@
-# Projet développement informatique 2
-
-## Cahier des charges
+# Cahier des charges
 
 ### 1. Présentation du client
 
