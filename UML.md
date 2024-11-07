@@ -1,1 +1,1 @@
-![UML img](https://github.com/NicoHoed/2TL1-2-Fourmis/blob/main/Les%20fourmis%20UML_1.png)
+![UML img](https://github.com/NicoHoed/2TL1-2-Fourmis/blob/main/UML_fourmis.png)
