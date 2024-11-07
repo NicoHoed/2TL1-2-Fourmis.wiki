@@ -52,7 +52,7 @@ Le projet est prévu sur une période de 3 mois, par itérations. Les itération
 
 ### 12. MVP
 
-La première itération consistera en une interface graphique simple montrant les évenements se passant dans la colonnie et les données fonctionnelles.
+La première itération consistera en une interface graphique simple montrant les attaques de prédateurs et les données de la colonnie(nombre de fourmi, nbr de fourmi de chaque type, quantité de nourriture, niveau de la colonnie).
 
 ### 13. Chatbot
 
