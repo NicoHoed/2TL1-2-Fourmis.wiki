@@ -16,7 +16,7 @@ Nous avons commencé par représenter la classe `Ant`. Celle-ci hérite des type
     La reine **pond les œufs**.
 
 - **`Soldier`**  
-    Les soldats **défendent le nid**.
+    La colonie les utilise pour **défendre le nid**.
 
 - **`Worker`**  
     Les ouvrières **cherchent la nourriture** et **l'apportent au nid**.
