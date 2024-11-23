@@ -1,19 +1,19 @@
-## Forces du groupes
+## Forces du groupe
 
-- Le groupe a respecte les echeances et a fait tout son possible pour etre a jour.
-- Bonne communication entre les membres du groupe lors de l'implementation du projet.
-- Bonne communication avec le client lors des demonstrations.
-
----
-
-## Faiblesses du groupes
-
-- Les membres du groupe travaillent de leur cote.
-- Repartition du travail pas equitable.
+- Le groupe a respecté les échéances et a fait tout son possible pour être à jour.  
+- Bonne communication entre les membres du groupe lors de l'implémentation du projet.  
+- Bonne communication avec le client lors des démonstrations.  
 
 ---
 
-## Ameliorations possibles
+## Faiblesses du groupe
 
-- Repartition des taches plus equitable.
-- Planifier des meetings plus regulierement afin de travailler ensemble au meme moment.
+- Les membres du groupe travaillent de leur côté.  
+- Répartition du travail pas équitable.  
+
+---
+
+## Améliorations possibles
+
+- Répartition des tâches plus équitable.  
+- Planifier des réunions plus régulièrement afin de travailler ensemble au même moment.  
